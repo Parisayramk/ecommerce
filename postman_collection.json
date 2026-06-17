@@ -1,0 +1,13 @@
+{
+  "info": {
+    "name": "Mid-Level E-Commerce API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {"name": "Add Product", "request": {"method": "POST", "header": [{"key": "Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"name\": \"Sample Product\",\n  \"description\": \"A nice item\",\n  \"price\": 9.99,\n  \"quantity\": 10\n}"},"url":{"raw":"http://localhost:8000/products","protocol":"http","host":["localhost"],"port":"8000","path":["products"]}}},
+    {"name": "Get All Products", "request": {"method": "GET","url":{"raw":"http://localhost:8000/products","protocol":"http","host":["localhost"],"port":"8000","path":["products"]}}},
+    {"name": "Get Product by ID", "request": {"method": "GET","url":{"raw":"http://localhost:8000/products/1","protocol":"http","host":["localhost"],"port":"8000","path":["products","1"]}}},
+    {"name": "Update Product", "request": {"method": "PUT","header": [{"key": "Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"price\": 12.50\n}"},"url":{"raw":"http://localhost:8000/products/1","protocol":"http","host":["localhost"],"port":"8000","path":["products","1"]}}},
+    {"name": "Delete Product", "request": {"method": "DELETE","url":{"raw":"http://localhost:8000/products/1","protocol":"http","host":["localhost"],"port":"8000","path":["products","1"]}}}
+  ]
+}
